@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | My Full-Stack App</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <style>
+    body { margin:0; font-family:Inter, sans-serif; background:#f7f9fc; color:#0f172a; }
+    header { background:white; padding:18px 0; border-bottom:1px solid #e6edf3; }
+    .container { max-width:1100px; margin:0 auto; padding:0 20px; }
+    nav { display:flex; justify-content:space-between; align-items:center; }
+    a { text-decoration:none; color:#0f172a; }
+    .btn { padding:10px 16px; border-radius:8px; }
+    .btn-primary { background:#2563eb; color:white; }
+    .hero { padding:80px 20px; text-align:center; }
+    .hero h1 { font-size:42px; margin-bottom:12px; }
+    .hero p { font-size:18px; color:#475569; max-width:650px; margin:0 auto 30px; }
+    .section { padding:50px 20px; }
+    .grid { display:grid; grid-template-columns:1fr; gap:20px; }
+    @media(min-width:800px){ .grid { grid-template-columns:repeat(3,1fr); } }
+    .card { background:white; padding:24px; border-radius:12px; box-shadow:0 6px 18px rgba(16,24,40,0.06); }
+    .card h3 { margin-top:0; }
+    footer { padding:24px; text-align:center; color:#64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="/"><strong>MyFullStackApp</strong></a>
+        <div style="display:flex; gap:14px">
+          <a href="/features">Features</a>
+          <a href="/dashboard">Dashboard</a>
+          <a href="/login" class="btn btn-primary">Login</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Build Modern Full-Stack Applications Easily</h1>
+    <p>Start with a clean, scalable, production-ready template that connects frontend, backend APIs, authentication, and database — all in one place.</p>
+    <a href="/get-started" class="btn btn-primary">Get Started</a>
+  </section>
+
+  <section class="section container">
+    <h2 style="text-align:center; margin-bottom:30px;">Why Choose This Starter?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>⚡ Fast Setup</h3>
+        <p>Bootstrap your project with a pre-configured frontend + backend structure. No unnecessary complexity.</p>
+      </div>
+      <div class="card">
+        <h3>🔐 Authentication</h3>
+        <p>Integrated login flow using JSON Web Tokens or session-based auth. Easy to extend for roles.</p>
+      </div>
+      <div class="card">
+        <h3>📡 API Ready</h3>
+        <p>Use REST or GraphQL. Endpoints are wired with clean patterns for controllers, services, and DTOs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <h2 style="text-align:center; margin-bottom:30px;">Core Features</h2>
+    <div class="grid">
+      <div class="card"><h3>🗃 Database Integration</h3><p>Connect to MongoDB, PostgreSQL, MySQL, or SQLite seamlessly.</p></div>
+      <div class="card"><h3>📊 Dashboard Ready</h3><p>Easily plug in charts, analytics, or admin panels.</p></div>
+      <div class="card"><h3>🌐 Realtime Updates</h3><p>WebSockets or SSE included for notifications and live sync.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <small>© <span id="year"></span> MyFullStackApp — All Rights Reserved</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
